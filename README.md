@@ -24,6 +24,14 @@ Some linked library records in the free collection offer borrowing or previews r
 
 English editions published by Northern Star Academic Press at **[russianmathbooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue)**. These are paid books, separate from the free-resource collection below.
 
+**Collector Hardcover & Multi-Volume Omnibuses (Live on Amazon & [RussianMathBooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=omnibuses)):**
+- **[Popova's Arithmetic: Complete Grades 1–4 Omnibus (Hardcover)](https://www.amazon.com/dp/180910369X)** · [Book Page & Sample](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=popova_omnibus)
+- **[Kiselev's Arithmetic & Algebra: Complete Three-Book Edition (Hardcover)](https://www.amazon.com/dp/1809101697)** · [Book Page & Sample](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=kiselev_omnibus)
+- **[Fikhtengol'ts' Foundations of Mathematical Analysis: Complete Two-Volume Edition](https://www.amazon.com/dp/1809103649)** · [Book Page & Sample](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=fikhtengolts_omnibus)
+- **[Gantmacher's Theory of Matrices: Complete Two-Volume Edition (Hardcover)](https://www.amazon.com/dp/1809103665)** · [Book Page & Sample](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=gantmacher_omnibus)
+
+**Free Math Resources & Companion Portals:** [Free Visual Cheat Sheets (Perelman Mental Math & Classics)](https://russianmathbooks.com/cheatsheets/?utm_source=awesome_math_books&utm_medium=github) · [DailyMath.academy (Free Daily Russian Math Problems)](https://dailymath.academy/?utm_source=awesome_math_books&utm_medium=github) · [HiddenRussianMath.com (1136–1995 Priority Audits & 6 Live Labs)](https://hiddenrussianmath.com/?utm_source=awesome_math_books&utm_medium=github) · [HiddenSovietAI.com (Primary-Source ML History & NumPy Proofs)](https://hiddensovietai.com/?utm_source=awesome_math_books&utm_medium=github) · [ConformalPrediction.com](https://conformalprediction.com/?utm_source=awesome_math_books&utm_medium=github)
+
 - **[Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
 - **[Berezanskaya: Arithmetic - Problems and Exercises](https://russianmathbooks.com/books/berezanskaya-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
 - **[Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
