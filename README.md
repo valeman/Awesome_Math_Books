@@ -2,6 +2,38 @@
 
 **[russianmathbooks.com](https://russianmathbooks.com/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue) - Our English editions of classical Russian mathematics books (commercial).**
 
+## Classical Russian Mathematics, Now in English (Commercial)
+
+<p align="center">
+<a href="https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/kiselev-arithmetic.jpg" alt="Kiselev's Arithmetic - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/popova-complete-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/popova-complete-arithmetic-problems.jpg" alt="Popova's Collection of Arithmetic Problems, Grades 1-4 - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/arzhenikov-complete-primary-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/arzhenikov-complete-primary-arithmetic.jpg" alt="Arzhenikov's Arithmetic Problems and Examples, Years 1-4, four volumes in one - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/kiselev-complete-arithmetic-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/kiselev-complete-arithmetic-algebra.jpg" alt="Kiselev's Arithmetic and Algebra, three books in one - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/kiselev-complete-geometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/kiselev-complete-geometry.jpg" alt="Kiselev's Geometry, Planimetry and Stereometry in one - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/modenov-special-course-complete/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/modenov-special-course-complete.jpg" alt="Modenov's Special Course in Elementary Mathematics, two volumes in one - English edition, book cover" width="15.5%"></a>
+</p>
+
+<p align="center">
+<a href="https://russianmathbooks.com/books/fikhtengolts-foundations-analysis-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/fikhtengolts-foundations-analysis-omnibus.jpg" alt="Fikhtengol'ts' Foundations of Mathematical Analysis, two volumes in one - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/fikhtengolts-course-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/fikhtengolts-course-calculus-volume-i.jpg" alt="Fikhtengol'ts' Course of Differential and Integral Calculus, Volume I - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/gantmacher-matrices-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/gantmacher-matrices-omnibus.jpg" alt="Gantmacher's Theory of Matrices, two volumes in one - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/smirnov-higher-mathematics-volume-ii.jpg" alt="Smirnov's Course of Higher Mathematics, Volume II - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/demidovich-analysis-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/demidovich-analysis-problems.jpg" alt="Demidovich's Problems and Exercises in Mathematical Analysis - English edition, book cover" width="15.5%"></a>
+<a href="https://russianmathbooks.com/books/luzin-differential-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured"><img src="docs/assets/luzin-differential-calculus.jpg" alt="Luzin's Differential Calculus - English edition, book cover" width="15.5%"></a>
+</p>
+
+**[Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)** was the arithmetic textbook of Russian and Soviet schools from 1884 to the 1950s. It proves every rule instead of just stating it, so the reader learns why arithmetic works. This is the first complete English translation, by Valery Manokhin, PhD.
+
+**Complete sets in one volume:** [Popova's Arithmetic Problems, Grades 1-4](https://russianmathbooks.com/books/popova-complete-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Arzhenikov's Arithmetic Problems and Examples, Years 1-4](https://russianmathbooks.com/books/arzhenikov-complete-primary-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Kiselev's Arithmetic and Algebra](https://russianmathbooks.com/books/kiselev-complete-arithmetic-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Kiselev's Geometry](https://russianmathbooks.com/books/kiselev-complete-geometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Modenov's Special Course in Elementary Mathematics](https://russianmathbooks.com/books/modenov-special-course-complete/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Fikhtengol'ts' Foundations of Mathematical Analysis](https://russianmathbooks.com/books/fikhtengolts-foundations-analysis-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Gantmacher's Theory of Matrices](https://russianmathbooks.com/books/gantmacher-matrices-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)
+
+**For university:** [Fikhtengol'ts' Course of Calculus, Volume I](https://russianmathbooks.com/books/fikhtengolts-course-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Smirnov's Higher Mathematics, Volume II](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Demidovich's Problems in Mathematical Analysis](https://russianmathbooks.com/books/demidovich-analysis-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured) | [Luzin's Differential Calculus](https://russianmathbooks.com/books/luzin-differential-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)
+
+**[See Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)** | **[Sample pages](https://russianmathbooks.com/books/kiselev-arithmetic/?preview=1&utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)** | **[Find your level: free 5-minute quiz](https://russianmathbooks.com/start-here/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=placement_quiz#placement-quiz)** | **[All complete sets](https://russianmathbooks.com/omnibuses/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)** | **[Browse all our books](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=featured)**
+
+Here for the free books? [Go straight to the free collection](#math).
+
+### Support this free collection
+
 ⭐ If you find this repository useful, please **consider starring it**.
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/valeman/Awesome_Math_Books?style=social)
@@ -24,46 +56,68 @@ Some linked library records in the free collection offer borrowing or previews r
 
 English editions published by Northern Star Academic Press at **[russianmathbooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue)**. These are paid books, separate from the free-resource collection below.
 
+### Where to start: arithmetic to analysis
+
+Grades are US school grades. Adults learning on their own can start at the first book that looks new.
+
+- **Grades 4-7: [Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - every rule proved, not just stated. Whole numbers, fractions, decimals and proportion. **Start here if you are unsure.**
+- **Grades 4-7: [Berezanskaya: Arithmetic - Problems and Exercises](https://russianmathbooks.com/books/berezanskaya-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - 2,354 problems, from oral drills to full word problems. The companion to the Arithmetic.
+- **Grades 7-9: [Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - polynomials, equations, square roots and quadratics, built up step by step.
+- **Grades 8-10: [Kiselev's Planimetry](https://russianmathbooks.com/books/kiselev-planimetry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - plane geometry with real proofs: triangles, circles, similarity and areas.
+- **Grades 9-12: [Kiselev's Algebra, Part II](https://russianmathbooks.com/books/kiselev-algebra-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - functions, logarithms, progressions, complex numbers and the binomial theorem.
+- **Grades 11-12: [Kiselev's Calculus](https://russianmathbooks.com/books/kiselev-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - limits, derivatives and integrals for the last school years.
+- **University: [Gunter and Kuzmin: Collection of Problems in Higher Mathematics](https://russianmathbooks.com/books/gunter-kuzmin-higher-mathematics/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - an 814-page problem book, from analytic geometry to differential equations.
+- **University: [Fikhtengol'ts' Foundations of Mathematical Analysis, Volume I](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=start_path)** - real numbers, limits, derivatives and integrals, done properly.
+
+Not sure of your level? [Take the free 5-minute placement quiz](https://russianmathbooks.com/start-here/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=placement_quiz#placement-quiz). Want to look first? [Read sample pages from our books](https://russianmathbooks.com/look-inside/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=sample_pages).
+
+### Complete sets in one volume
+
 **Collector Hardcover & Multi-Volume Omnibuses (Live on Amazon & [RussianMathBooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=omnibuses)):**
-- **[Popova's Arithmetic: Complete Grades 1–4 Omnibus (Hardcover)](https://www.amazon.com/dp/180910369X)** · [Book Page & Sample](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=popova_omnibus)
-- **[Kiselev's Arithmetic & Algebra: Complete Three-Book Edition (Hardcover)](https://www.amazon.com/dp/1809101697)** · [Book Page & Sample](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=kiselev_omnibus)
-- **[Fikhtengol'ts' Foundations of Mathematical Analysis: Complete Two-Volume Edition](https://www.amazon.com/dp/1809103649)** · [Book Page & Sample](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=fikhtengolts_omnibus)
-- **[Gantmacher's Theory of Matrices: Complete Two-Volume Edition (Hardcover)](https://www.amazon.com/dp/1809103665)** · [Book Page & Sample](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=gantmacher_omnibus)
 
-**Free Math Resources & Companion Portals:** [Free Visual Cheat Sheets (Perelman Mental Math & Classics)](https://russianmathbooks.com/cheatsheets/?utm_source=awesome_math_books&utm_medium=github) · [DailyMath.academy (Free Daily Russian Math Problems)](https://dailymath.academy/?utm_source=awesome_math_books&utm_medium=github) · [HiddenRussianMath.com (1136–1995 Priority Audits & 6 Live Labs)](https://hiddenrussianmath.com/?utm_source=awesome_math_books&utm_medium=github) · [HiddenSovietAI.com (Primary-Source ML History & NumPy Proofs)](https://hiddensovietai.com/?utm_source=awesome_math_books&utm_medium=github) · [ConformalPrediction.com](https://conformalprediction.com/?utm_source=awesome_math_books&utm_medium=github)
+- **[Popova's Arithmetic: Complete Grades 1–4 Omnibus (Hardcover)](https://www.amazon.com/dp/180910369X)** · [Book Page & Sample](https://russianmathbooks.com/books/popova-complete-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=popova_omnibus)
+- **[Arzhenikov's Arithmetic Problems and Examples: Complete Four-Volume Omnibus, Years 1–4 (Paperback)](https://www.amazon.com/dp/1809101484)** · [Book Page & Sample](https://russianmathbooks.com/books/arzhenikov-complete-primary-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=arzhenikov_omnibus)
+- **[Kiselev's Arithmetic & Algebra: Complete Three-Book Edition (Hardcover)](https://www.amazon.com/dp/1809101697)** · [Book Page & Sample](https://russianmathbooks.com/books/kiselev-complete-arithmetic-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=kiselev_omnibus)
+- **[Fikhtengol'ts' Foundations of Mathematical Analysis: Complete Two-Volume Edition (Paperback)](https://www.amazon.com/dp/1809103649)** · [Book Page & Sample](https://russianmathbooks.com/books/fikhtengolts-foundations-analysis-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=fikhtengolts_omnibus)
+- **[Gantmacher's Theory of Matrices: Complete Two-Volume Edition (Paperback)](https://www.amazon.com/dp/1809103665)** · [Book Page & Sample](https://russianmathbooks.com/books/gantmacher-matrices-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=gantmacher_omnibus)
 
-- **[Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Berezanskaya: Arithmetic - Problems and Exercises](https://russianmathbooks.com/books/berezanskaya-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Algebra, Part II](https://russianmathbooks.com/books/kiselev-algebra-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Problems and Exercises in Elementary Algebra](https://russianmathbooks.com/books/kiselev-problems-elementary-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Planimetry](https://russianmathbooks.com/books/kiselev-planimetry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Stereometry](https://russianmathbooks.com/books/kiselev-stereometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Calculus](https://russianmathbooks.com/books/kiselev-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Fikhtengol'ts' Foundations of Mathematical Analysis, Volume I](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Fikhtengol'ts' Foundations of Mathematical Analysis, Volume II](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Demidovich's Analysis Problems](https://russianmathbooks.com/books/demidovich-analysis-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Demidovich's Analysis Problems for Engineers](https://russianmathbooks.com/books/demidovich-analysis-problems-engineering/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Gunter and Kuzmin: Problems in Higher Mathematics, Part I](https://russianmathbooks.com/books/gunter-kuzmin-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Gunter and Kuzmin: Problems in Higher Mathematics, Part II](https://russianmathbooks.com/books/gunter-kuzmin-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Markov: The Calculus of Probabilities](https://russianmathbooks.com/books/markov-calculus-of-probabilities/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Rachinsky: 1001 Problems in Mental Arithmetic](https://russianmathbooks.com/books/rachinsky-1001-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
-- **[Kiselev's Systematic Course of Arithmetic](https://russianmathbooks.com/books/kiselev-systematic-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
+### Save with a digital set
 
-**Other editions:**
+Each set costs less than buying its books separately.
 
-- [Arithmetic](https://russianmathbooks.com/books/malinin-burenin-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) by A. Malinin and K. Burenin.
-- [Entertaining Arithmetic](https://russianmathbooks.com/books/perelman-entertaining-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) by Ya.I. Perelman.
-- [Collection of Problems in Geometry, Part I: Planimetry](https://russianmathbooks.com/books/rybkin-planimetry-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) by N.A. Rybkin.
-- [Algebra](https://russianmathbooks.com/books/barsukov-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) by A.N. Barsukov.
-- [Solutions to Rachinsky's 1001 Problems](https://russianmathbooks.com/books/rachinsky-1001-solutions/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) by V. Manokhin.
+- **[Kiselev Six-Book Curriculum](https://russianmathbooks.com/bundles/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=bundles#bundle-kiselev-six-book-curriculum)** - Arithmetic, Algebra I and II, Planimetry, Stereometry and Calculus: the whole school course.
+- **[Classical Mathematics Complete](https://russianmathbooks.com/bundles/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=bundles#bundle-classical-math-complete)** - Arithmetic, Algebra I and II, Markov's probability and Rachinsky's 1001 problems.
+- **[Complete Russian Geometry Set](https://russianmathbooks.com/bundles/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=bundles#bundle-russian-geometry-complete)** - five geometry books, from Kiselev to Rybkin's problems.
+- **[Russian Problem Books and Olympiad Collection](https://russianmathbooks.com/bundles/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=bundles#bundle-russian-problem-books-collection)** - twelve problem books, including both Demidovich collections.
+
+### Our editions by subject
+
+- **Arithmetic:** [Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Berezanskaya: Arithmetic - Problems and Exercises](https://russianmathbooks.com/books/berezanskaya-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Systematic Course of Arithmetic](https://russianmathbooks.com/books/kiselev-systematic-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Malinin and Burenin's Arithmetic](https://russianmathbooks.com/books/malinin-burenin-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Vereshchagin's Arithmetic Problems](https://russianmathbooks.com/books/vereshchagin-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Malinin's Problems for Mental Calculation](https://russianmathbooks.com/books/malinin-mental-calculation/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Rachinsky: 1001 Problems in Mental Arithmetic](https://russianmathbooks.com/books/rachinsky-1001-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Solutions to Rachinsky's 1001 Problems](https://russianmathbooks.com/books/rachinsky-1001-solutions/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Algebra:** [Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Algebra, Part II](https://russianmathbooks.com/books/kiselev-algebra-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Elementary Algebra](https://russianmathbooks.com/books/kiselev-elementary-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Elements of Algebra and Analysis, Part One](https://russianmathbooks.com/books/kiselev-elements-algebra-analysis-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Problems and Exercises in Elementary Algebra](https://russianmathbooks.com/books/kiselev-problems-elementary-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Shaposhnikov and Valtsov's Algebra Problems, Part I](https://russianmathbooks.com/books/shaposhnikov-valtsov-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Barsukov's Algebra](https://russianmathbooks.com/books/barsukov-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Geometry:** [Kiselev's Planimetry](https://russianmathbooks.com/books/kiselev-planimetry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Elementary Geometry](https://russianmathbooks.com/books/kiselev-elementary-geometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Stereometry](https://russianmathbooks.com/books/kiselev-stereometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Rybkin's Planimetry Problems](https://russianmathbooks.com/books/rybkin-planimetry-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Trigonometry:** [Rashevsky's Trigonometry](https://russianmathbooks.com/books/rashevsky-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Rybkin's Plane Trigonometry](https://russianmathbooks.com/books/rybkin-plane-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Davidov's Beginnings of Trigonometry](https://russianmathbooks.com/books/davidov-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Calculus and analysis:** [Kiselev's Calculus](https://russianmathbooks.com/books/kiselev-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Fikhtengol'ts' Foundations of Mathematical Analysis, Volume I](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Fikhtengol'ts' Foundations of Mathematical Analysis, Volume II](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Fikhtengol'ts' Course of Differential and Integral Calculus, Volume I](https://russianmathbooks.com/books/fikhtengolts-course-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Piskunov's Calculus, Volume I](https://russianmathbooks.com/books/piskunov-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Volume II](https://russianmathbooks.com/books/piskunov-calculus-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Granville and Luzin's Calculus, Part I](https://russianmathbooks.com/books/granville-luzin-calculus-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Demidovich's Analysis Problems](https://russianmathbooks.com/books/demidovich-analysis-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Demidovich's Analysis Problems for Engineers](https://russianmathbooks.com/books/demidovich-analysis-problems-engineering/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Luzin's Theory of Functions of a Real Variable](https://russianmathbooks.com/books/luzin-theory-of-functions-real-variable/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Higher mathematics:** [Gunter and Kuzmin: Collection of Problems in Higher Mathematics](https://russianmathbooks.com/books/gunter-kuzmin-higher-mathematics/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Smirnov's Course of Higher Mathematics, Volume I](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Volume II](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Gunter and Kuzmin, Part I](https://russianmathbooks.com/books/gunter-kuzmin-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Part II](https://russianmathbooks.com/books/gunter-kuzmin-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Probability:** [Markov: The Calculus of Probabilities](https://russianmathbooks.com/books/markov-calculus-of-probabilities/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Puzzles and olympiads:** [Perelman's Entertaining Arithmetic](https://russianmathbooks.com/books/perelman-entertaining-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Zubelevich's Moscow Olympiad Problems](https://russianmathbooks.com/books/zubelevich-moscow-olympiads/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **History:** [Yushkevich: History of Mathematics in Russia](https://russianmathbooks.com/books/yushkevich-history-mathematics-russia/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Kiselev's Arithmetic in other languages:** [Spanish](https://russianmathbooks.com/books/aritmetica-espanol/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=languages) · [Portuguese](https://russianmathbooks.com/books/kiselev-arithmetic-portuguese/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=languages) · [French](https://russianmathbooks.com/books/kiselev-arithmetic-french/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=languages) · [German](https://russianmathbooks.com/books/kiselev-arithmetic-german/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=languages)
 
 **[Browse the full catalogue at russianmathbooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue)** | [Mathematics bundles](https://russianmathbooks.com/bundles/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=bundles)
+
+### More from Valery Manokhin
+
+- **[valeriy.ai](https://valeriy.ai/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - books, essays and free guides on forecasting, conformal prediction and machine learning.
+- **[conformalbenchmark.org](https://conformalbenchmark.org/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - open leaderboards comparing conformal prediction and probabilistic forecasting methods.
+- **[conformalquant.com](https://conformalquant.com/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - conformal prediction and risk mathematics for finance, with guides and research notes.
+
+**Free Math Resources & Companion Portals:** [Free Visual Cheat Sheets (Perelman Mental Math & Classics)](https://russianmathbooks.com/cheatsheets/?utm_source=awesome_math_books&utm_medium=github) · [DailyMath.academy (Free Daily Russian Math Problems)](https://dailymath.academy/?utm_source=awesome_math_books&utm_medium=github) · [HiddenRussianMath.com (1136–1995 Priority Audits & 6 Live Labs)](https://hiddenrussianmath.com/?utm_source=awesome_math_books&utm_medium=github) · [HiddenSovietAI.com (Primary-Source ML History & NumPy Proofs)](https://hiddensovietai.com/?utm_source=awesome_math_books&utm_medium=github) · [ConformalPrediction.com](https://conformalprediction.com/?utm_source=awesome_math_books&utm_medium=github)
 
 ---
 
 ## Table of Contents
 
+* [Our Books: Where to Start](#where-to-start-arithmetic-to-analysis)
 * [Math](#math)
 * [Machine_learning](#machine_learning)
 * [Physics](#physics)
@@ -79,16 +133,16 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 
 1. [Probability - First Steps](https://archive.org/details/ProbabilityTheoryfirstSteps/page/n9/mode/2up) by E.S. Wentzel 🔥🔥🔥🔥🔥
 2. [Applied Problems in Probability Theory](https://archive.org/details/wentzel-ovcharov-applied-problems-in-probability-theory/page/83/mode/2up) by Wentzel and Ovcharov
-3. [Principles of Mathematical Analysis](https://archive.org/details/principlesofmath00rudi) by Walter Rudin
+3. [Principles of Mathematical Analysis](https://archive.org/details/principlesofmath00rudi) by Walter Rudin → Our edition on this topic: [Fikhtengol'ts' Foundations of Mathematical Analysis, Volume I](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 4. [What Is Mathematics?](https://www.cimat.mx/~gil/docencia/2017/mate_elem/%5BCourant,Robbins%5DWhat_Is_Mathematics(2nd_edition_1996)v2.pdf) by Richard Courant and Herbert Robbins
 5. [Introduction to matrix analysis](https://eclass.uoa.gr/modules/document/file.php/MATH553/%5BRichard_Bellman%5D_Introduction_to_Matrix_Analysis%2C%28BookFi.org%29.pdf) by Richard Bellman
 6. [Combinatorial mathematics for recreation](https://archive.org/details/VilenkinCombinatorialMathematics) Vilenkin
 7. [Challenging mathematical problems with elementary solutions, Volume I, Combinatorial Analysis and Probability Theory](https://ia802800.us.archive.org/13/items/ChallengingMathematicalProblemsWithElementarySolutionsVol1DoverYaglomYaglom/Challenging%20Mathematical%20Problems%20with%20Elementary%20Solutions%20Vol%201%20%28Dover%29%20-%20Yaglom%20%26%20Yaglom.pdf) Yaglom & Yaglom
 8. [Collection of problems in probability theory](https://gwern.net/doc/statistics/probability/1973-meshalkin-collectionofproblemsinprobabilitytheory.pdf) by Meshalkin
-9. [Algebra](https://archive.org/details/algebra-gelfand-1) by Gelfand and Shen
+9. [Algebra](https://archive.org/details/algebra-gelfand-1) by Gelfand and Shen → Our edition on this topic: [Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 10. [Kolmogorov Complexity and Algorithmic Randomness](https://www.lirmm.fr/~ashen/kolmbook-eng-scan.pdf) by Shen, Uspensky, Vereschagin
 11. [Mathematical Analysis – A Brief Course For Engineering Students](https://archive.org/details/bermant-aramanovich-mathematical-analysis-a-breif-course-for-engineering-students/page/503/mode/2up) by A.F . Bermant; I. G. Aramanovich
-12. [A Collection of Problems on a Course of Mathematical Analysis](https://www.karlin.mff.cuni.cz/~beckd/MAF/BERMAN%20G.%20N.,%20A%20Collection%20of%20Problems%20on%20a%20Course%20of%20Mathematical%20Analysis.pdf) by Berman
+12. [A Collection of Problems on a Course of Mathematical Analysis](https://www.karlin.mff.cuni.cz/~beckd/MAF/BERMAN%20G.%20N.,%20A%20Collection%20of%20Problems%20on%20a%20Course%20of%20Mathematical%20Analysis.pdf) by Berman → Our edition on this topic: [Gunter and Kuzmin's problem book](https://russianmathbooks.com/books/gunter-kuzmin-higher-mathematics/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 13. [Higher Mathematics ( Part 1) – for Engineering Students Part 1. Linear Algebra and Fundamentals of Mathematical Analysis](https://archive.org/details/efimov-demidovich-higher-mathematics-part-1-mir-1984)  by A. V. Efimov; B. P. Demidovich
 14. [Mathematical Analysis In Questions And Problems](https://archive.org/details/butuzov-ed.-mathematical-analysis-in-questions-and-problems-mir-1988/page/185/mode/2up) by B. F. Butuzov (Ed.); N. Ch. Krutitsknyn; G. N. Medvedev; A. A. Shishkin
 15. [Mathematical Handbook – Elementary Mathematics](https://archive.org/details/VygodskyElementaryMathematicalHandbook) by M. Vygodsky
@@ -98,7 +152,7 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 19. [The method of mathematical induction](https://archive.org/details/The.Method.Of.Mathematical.InductionSominskii1961) by Sominskii
 20. [Methods Of Solving Problems in High School Mathematics](https://archive.org/details/tsypkin-pinsky-methods-of-solving-problems-in-high-school-mathematics-mir/mode/2up) by A. G. Tsypkin; A. I. Pinsky ; V. I. Blagodatskikh (Editor)
 21. [Mathematical Handbook – Higher Mathematics](https://mirtitles.org/2022/06/02/mathematical-handbook-higher-mathematics-vygodsky/) by Vygodsky
-22. Differential and Integral Calculus (Volumes 1 & 2) [volume 1](https://archive.org/details/piskunov-differential-and-integral-calculus-volume-1-mir) [volume II](https://archive.org/details/piskunov-differential-and-integral-calculus-volume-2-mir) by Piskunov
+22. Differential and Integral Calculus (Volumes 1 & 2) [volume 1](https://archive.org/details/piskunov-differential-and-integral-calculus-volume-1-mir) [volume II](https://archive.org/details/piskunov-differential-and-integral-calculus-volume-2-mir) by Piskunov → In print from us: Piskunov's Calculus in a new English translation, [Volume I](https://russianmathbooks.com/books/piskunov-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) and [Volume II](https://russianmathbooks.com/books/piskunov-calculus-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 23. [Higher Mathematics For Beginners And Its Application To Physics](https://mirtitles.org/2022/07/04/higher-mathematics-for-beginners-and-its-application-to-physics-zeldovich/) by Zeldovich
 24. [Calculus: Basic Concepts for High Schools](https://archive.org/details/LevTarasovCalculusBasicConceptsForHighSchools) by Tarasov
 25. [Differential Equations and the Calculus of Variations](https://archive.org/details/ElsgoltsDifferentialEquationsAndTheCalculusOfVariations) [pdf](https://mega.nz/file/bsdW0K5C#yRyCUQfK_TDz0CZq-ppLa5a_PUwy5TbD3BAAJ3zx7gM) by Elsgolts
@@ -157,13 +211,13 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 75. [Worked Problems In Applied Mathematics](https://archive.org/details/n.-n.-lebedev-i.-p.-skalskaya-y.-s.-uflyand-worked-problems-in-applied-mathematics-1965/page/n5/mode/2up) by N. N. Lebedev; I. P. Skalskaya; Y. S. Uflyand
 76. [Limits And Continuity ( Pocket Mathematical Library)](https://archive.org/details/korovkin-limits-and-continuity-pocket-mathematical-library)
     by P. P. Korovkin
-77. [Theory of Matrices, Volume I](https://archive.org/details/gantmacher-the-theory-of-matrices-vol-1-1959) by Gantmacher 🔥🔥🔥🔥🔥
+77. [Theory of Matrices, Volume I](https://archive.org/details/gantmacher-the-theory-of-matrices-vol-1-1959) by Gantmacher 🔥🔥🔥🔥🔥 → In print from us: [both volumes in one paperback](https://russianmathbooks.com/books/gantmacher-matrices-omnibus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match), in a new English translation (commercial).
 78. [Theory of Matrices, Volume II](https://archive.org/details/gantmacher-the-theory-of-matrices-vol-2-1959) by Gantmacher 🔥🔥🔥🔥🔥
 79. [Elements Of Applied Mathematics](https://archive.org/details/ZeldovichMyskisElementsOfAppliedMathematics) YA. B. Zeldovich, A. D. Myskis
 80. [Computational Mathematics](https://archive.org/details/computational-mathematics) by B. P. Demidovich; I. A. Maron
 81. [A Course Of Mathematical Analysis](https://archive.org/details/khinchin-a-course-of-mathematical-analysis) by A. Ya. Khinchin 🔥🔥🔥🔥🔥
 82. [Geometric Transformations 1](https://archive.org/details/i.-m.-yaglom-geometric-transformations-1-1962) by I. M. Yaglom
-83. [Problems In Plane Geometry ( Science For Everyone)](https://archive.org/details/SharyginProblemsInPlaneGeometryScienceForEveryone)
+83. [Problems In Plane Geometry ( Science For Everyone)](https://archive.org/details/SharyginProblemsInPlaneGeometryScienceForEveryone) → Our edition on this topic: [Kiselev's Planimetry](https://russianmathbooks.com/books/kiselev-planimetry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
     by I. F. Sharygin
 84. [Trigonometric Functions - Problem Solving Approach](https://archive.org/details/TrigonometricFunctions-ProblemSolvingApproach)
     by A. Panchishkin, E. Shavgulidze
@@ -196,7 +250,7 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 109. [Applied Probability](https://archive.org/details/ost-math-col10708/mode/2up) by Paul Pfeiffer
 110. [Introduction to probability](https://archive.org/details/introductiontopr0000freu_s9u6) by John Freund
 111. [Probability](https://archive.org/details/probability0000unse_s2l6/page/n3/mode/2up) by Leo Breiman
-112. [A Treatise of Probability](https://www.gutenberg.org/files/32625/32625-pdf.pdf) by John Maynard Keynes
+112. [A Treatise of Probability](https://www.gutenberg.org/files/32625/32625-pdf.pdf) by John Maynard Keynes → Our edition on this topic: [Markov: The Calculus of Probabilities](https://russianmathbooks.com/books/markov-calculus-of-probabilities/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 113. [Geometrical probability](https://archive.org/details/geometricalproba033077mbp/page/n5/mode/2up) by Kendall & Moran
 114. [Problems In Linear Algebra](https://archive.org/details/ProskuryakovProblemsInLinearAlgebra/page/n53/mode/2up) by I. V. Proskuryakov
 115. [Linear Algebra](https://archive.org/details/VoyevodinLinearAlgebraMir1983/page/n3/mode/2up) by V. V. Voyevodin
@@ -259,7 +313,7 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 168. [A Course Of Mathematical Analysis Vol 1](https://archive.org/details/nikolsky-a-course-of-mathematical-analysis-vol-1-mir?utm_source=chatgpt.com) by S. M. Nikolsky (MIPT core mathematical analysis textbook) 🔥🔥🔥🔥🔥
 169. [A Course Of Mathematical Analysis Vol 2](https://archive.org/details/nikolsky-a-course-of-mathematical-analysis-vol-2-mir) by S. M. Nikolsky (MIPT core mathematical analysis textbook) 🔥🔥🔥🔥🔥
 170. [Problems In Elementary Mathematics](https://archive.org/details/LidskyOvsyannikovTuliakovShabuninProblemsInElementaryMathematicsMirPublishers) by V. Lidsky, L. Ovsyannikov, A. Tuliakov and M. Shabunin. [Alternative record](https://archive.org/details/ProblemsInMathematicsByV.Lidskii). A problem-solving companion that ranges across calculus, algebra, and geometry. Offers clear solutions and is perfect for deepening mathematical intuition.
-171. [A Course of Higher Mathematics (Vol. 1–5)](https://archive.org/search?query=creator%3A%22V.+I.+Smirnov%22) by V. I. Smirnov. Catalogue search for available volumes covering analysis, differential equations, and complex function theory.
+171. [A Course of Higher Mathematics (Vol. 1–5)](https://archive.org/search?query=creator%3A%22V.+I.+Smirnov%22) by V. I. Smirnov. Catalogue search for available volumes covering analysis, differential equations, and complex function theory. → In print from us: Smirnov's Course in a new English translation, [Volume I](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) and [Volume II](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 172. [The Man Who Counted – Malba Tahan](https://archive.org/details/TheManWhoCounted-English-MalbaTahan). [Alternative record](https://archive.org/details/the-man-who-counted-malba-tahan). A mathematical Arabian Nights: enjoy fables packed with number theory, logic, and elegant problem-solving.
 173. [The Universal History of Numbers](https://archive.org/details/universalhistory0000ifra_y2b9) by Georges Ifrah. A global, epic journey through how human beings invented and evolved number systems—brilliant and sweeping.
 174. [Zero: The Biography of a Dangerous Idea](https://archive.org/details/isbn_9780670884575) by Charles Seife. A deep dive into the philosophical and mathematical impact of the number zero, from ancient India to modern physics.
@@ -281,11 +335,11 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 190. [Probabilistic method](https://math.bme.hu/~gabor/oktatas/SztoM/AlonSpencer.ProbMethod3ed.pdf) by Alon and Spencer
 191. [An Introduction to The Theory of Numbers](https://ia801401.us.archive.org/11/items/in.ernet.dli.2015.147898/2015.147898.An-Introduction-To-The-Theory-Of-Numbers-Fourth-Edition.pdf) by Hardy and Wright (1938)
 192. [Introduction to number theory](https://web.math.ku.dk/~risager/introtal/main.pdf) by Morten Risager
-193. [Course of pure mathematics](https://archive.org/details/courseofpuremath00hardrich/page/n7/mode/2up) by Hardy (1921)
+193. [Course of pure mathematics](https://archive.org/details/courseofpuremath00hardrich/page/n7/mode/2up) by Hardy (1921) → Our edition on this topic: [Kiselev's Calculus](https://russianmathbooks.com/books/kiselev-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 194. [Mishchenko, Fomenko A Course Of Differential Geometry And Topology](https://archive.org/details/MishchenkoFomenkoACourseOfDifferentialGeometryAndTopology/mode/2up)
 195. [Number systems](https://archive.org/details/fomin-number-systems/) by S.V. Fomin
-196. [Problems In Mathematical Analysis](https://archive.org/details/DemidovichEtAlProblemsInMathematicalAnalysisMir1970) the iconic book elite Chinese students called Jimmy.
-197. [Trigonometry](https://dn790008.ca.archive.org/0/items/GelfandSaulTrigonometry/GelfandSaul-Trigonometry.pdf) by Gelfand and Saul 🔥🔥🔥🔥🔥
+196. [Problems In Mathematical Analysis](https://archive.org/details/DemidovichEtAlProblemsInMathematicalAnalysisMir1970) the iconic book elite Chinese students called Jimmy. → In print from us: [Demidovich, Analysis Problems](https://russianmathbooks.com/books/demidovich-analysis-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match), 4,683 problems in a new English translation, and the [collection for engineers](https://russianmathbooks.com/books/demidovich-analysis-problems-engineering/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
+197. [Trigonometry](https://dn790008.ca.archive.org/0/items/GelfandSaulTrigonometry/GelfandSaul-Trigonometry.pdf) by Gelfand and Saul 🔥🔥🔥🔥🔥 → Our edition on this topic: [Rashevsky's Trigonometry](https://russianmathbooks.com/books/rashevsky-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 198. [Algebra](https://www.cimat.mx/ciencia_para_jovenes/bachillerato/libros/algebra_gelfand.pdf) by Gelfand and Shen 🔥🔥🔥🔥🔥
 199. [Elements Of Applied Mathematics](https://archive.org/details/ZeldovichMyskisElementsOfAppliedMathematics) by Zeldovich and Myskis
 200. [Higher Math for Beginners](https://archive.org/details/HigherMathForBeginners/mode/2up) by Zeldovich and Yaglom
@@ -351,7 +405,7 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 260. [Plane Trigonometry](https://archive.org/details/planetrigonometr031769mbp) by Dresden, Arnold
 261. [Computational Methods Of Linear Algebra](https://archive.org/details/faddeeva-computational-methods-of-linear-algebra) by V. N. Faddeeva
 262. [Linear Algebra Done Right](https://linear.axler.net/) by Sheldon Axler
-263. [Algebra Can Be Fun](https://archive.org/details/perelman-algebra-can-be-fun-mir-1979) by Yakov Perelman
+263. [Algebra Can Be Fun](https://archive.org/details/perelman-algebra-can-be-fun-mir-1979) by Yakov Perelman → Our edition on this topic: [Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 264. [Linear Algebra](https://hefferon.net/linearalgebra/) by Jim Hefferon
 265. [A First Course in Linear Algebra](https://open.umn.edu/opentextbooks/textbooks/213) by Kenneth Kuttler and the Lyryx Learning team
 266. [Linear Algebra Done Wrong](https://archive.org/details/flooved3458) by Sergei Treil
@@ -392,6 +446,86 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 301. [Fundamentals of Numerical Computation](https://fncbook.com/) by Tobin A. Driscoll and Richard J. Braun
 302. [Toposes, Triples and Theories](https://tac.mta.ca/tac/reprints/articles/12/tr12.pdf) by Michael Barr and Charles Wells
 303. [Linear algebra notes](https://archive.org/details/santos-linearalgebra) by David A. Santos
+304. [Abstract Algebra: Theory and Applications](http://abstract.ups.edu/download/aata-20130816.pdf) by Thomas W. Judson
+305. [Algebra and Trigonometry, 2nd ed. (OpenStax)](https://openstax.org/details/books/algebra-and-trigonometry-2e) by Jay Abramson et al.
+306. [Algebra: Abstract and Concrete](https://homepage.math.uiowa.edu/~goodman/algebrabook.dir/book.2.6.pdf) by Frederick M. Goodman
+307. [Basic Algebra](https://www.math.stonybrook.edu/~aknapp/download/b2-alg-coverandinside.pdf) by Anthony W. Knapp
+308. [Basic Category Theory](https://arxiv.org/pdf/1612.09375) by Tom Leinster
+309. [A Computational Introduction to Number Theory and Algebra](https://www.shoup.net/ntb/ntb-v2_1.pdf) by Victor Shoup
+310. [A Course in Universal Algebra](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf) by Stanley N. Burris and H. P. Sankappanavar
+311. [Elementary Number Theory](https://wstein.org/ent/ent.pdf) by William Stein
+312. [The Great Story of Numbers](https://egbertrijke.github.io/elementary-number-theory-fall.pdf) by Egbert Rijke
+313. [Group Theory](https://www.jmilne.org/math/CourseNotes/GT.pdf) by J. S. Milne
+314. [Introduction to Modern Algebra](http://aleph0.clarku.edu/~djoyce/ma225/algebra.pdf) by David Joyce
+315. [Introduction to Modern Algebra (lecture notes)](https://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf) by Darij Grinberg
+316. [An Invitation to General Algebra and Universal Constructions](https://math.berkeley.edu/~gbergman/245/3.2.pdf) by George M. Bergman
+317. A Comprehensive Introduction to Linear Algebra [Part 1](https://cseweb.ucsd.edu/~gill/CILASite/Resources/ComprehensiveIntroductionLinearAlgegraPart1.pdf) [Part 2](https://cseweb.ucsd.edu/~gill/CILASite/Resources/ComprehensiveIntroductionLinearAlgegraPart2.pdf) [Part 3](https://cseweb.ucsd.edu/~gill/CILASite/Resources/ComprehensiveIntroductionLinearAlgegraPart3.pdf) by Joel G. Broida and S. Gill Williamson
+318. [Discover Linear Algebra (pre-release)](https://sites.ualberta.ca/~jsylvest/books/pdf/JSylvestre-DiscoverLinearAlgebra1-2025-PreRelease-Electronic.pdf) by Jeremy Sylvestre
+319. [Fundamentals of Linear Algebra](https://personal.math.ubc.ca/~carrell/NB.pdf) by James B. Carrell
+320. [Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares](https://web.stanford.edu/~boyd/vmls/vmls.pdf) by Stephen Boyd and Lieven Vandenberghe
+321. [Introduction to Vectors and Tensors](https://oaktrust.library.tamu.edu/server/api/core/bitstreams/06032ff0-a5bc-40d8-926d-965121f54d50/content) by Ray M. Bowen and C.-C. Wang
+322. [Applied Mathematics: Linear Algebra](https://oaktrust.library.tamu.edu/bitstreams/43a7c801-5a35-41b6-a486-b8a8c3e1b16d/download) by Ray M. Bowen
+323. [Linear Algebra](https://www.math.ucdavis.edu/~linear/linear-guest.pdf) by David Cherney, Tom Denton, Rohit Thomas, and Andrew Waldron
+324. [Linear Algebra (course notes)](https://www.math.ucdavis.edu/~anne/linear_algebra/mat67_course_notes.pdf) by Isaiah Lankham, Bruno Nachtergaele, and Anne Schilling
+325. [Linear Algebra for Computer Science (free edition)](https://la4cs.com/files/LA4CS-Free.pdf) by Manoj Thulasidas
+326. [Matrix Calculus for Machine Learning and Beyond (MIT 18.S096 notes)](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/mit18_s096iap23_lec_full.pdf) by Paige Bright, Alan Edelman, and Steven G. Johnson
+327. [Analytic Geometry](https://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf) by L. P. Siceloff, G. Wentworth, and D. E. Smith
+328. [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader and Dustin Ross (open access)
+329. [College Trigonometry](https://www.stitz-zeager.com/szct07042013.pdf) by Carl Stitz and Jeff Zeager
+330. [Differential Geometry: A First Course in Curves and Surfaces](https://www.math.uga.edu/sites/default/files/inline-files/ShifrinDiffGeo.pdf) by Theodore Shifrin
+331. [Differential Geometry: From Elastic Curves to Willmore Surfaces](https://link.springer.com/content/pdf/10.1007/978-3-031-39838-4.pdf) by Ulrich Pinkall and Oliver Gross (open access)
+332. [Elementary College Geometry](https://open.umn.edu/opentextbooks/textbooks/elementary-college-geometry) by Henry Africk
+333. [Plane Geometry](https://djm.cc/library/Plane_Geometry_Wentworth_Smith_edited.pdf) by G. Wentworth and D. E. Smith
+334. [The Rising Sea: Foundations of Algebraic Geometry](https://math.stanford.edu/~vakil/216blog/FOAGnov1817public.pdf) by Ravi Vakil
+335. [Trigonometry](https://www.mecmath.net/trig/Trigonometry.pdf) by Michael Corral
+336. [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf) by Allen Hatcher
+337. [A Concise Course in Algebraic Topology](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf) by J. P. May
+338. [Topology Without Tears](https://www.topologywithouttears.net/topbook.pdf) by Sidney A. Morris
+339. [Active Calculus: Single Variable](https://activecalculus.org/single2e/frontmatter.html) by Matthew Boelkins, David Austin, and Steven Schlicker
+340. [Advanced Calculus](https://people.math.harvard.edu/~shlomo/docs/Advanced_Calculus.pdf) by Lynn H. Loomis and Shlomo Sternberg
+341. [Advanced Calculus](https://sites.math.washington.edu/~folland/AdvCalc24.pdf) by Gerald B. Folland
+342. [Analysis of Functions of a Single Variable](https://spot.colorado.edu/~baggett/book.pdf) by Lawrence W. Baggett
+343. [The AP Calculus Problem Book](https://www.foresthillshs.org/ourpages/auto/2011/9/17/35386410/APCalcProbBook.pdf) by Chuck Garner
+344. [APEX Calculus](https://www.apexcalculus.com/downloads) by Gregory Hartman et al.
+345. [Basic Real Analysis](https://www.math.stonybrook.edu/~aknapp/download/b2-realanal-inside.pdf) by Anthony W. Knapp
+346. [Calculus](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf) by Gilbert Strang (MIT OpenCourseWare)
+347. [Calculus in Context](https://www.science.smith.edu/~callahan/cic/book.pdf) by James Callahan, David Cox, Kenneth Hoffman, et al.
+348. [Calculus: Early Transcendentals](https://open.umn.edu/opentextbooks/textbooks/415) by David Guichard
+349. [CLP-2 Integral Calculus: Problem Book](https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_problems.pdf) by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager
+350. [CLP-4 Vector Calculus](https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc_text.pdf) by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager
+351. [Differential Calculus: From Practice to Theory](https://milneopentextbooks.org/differential-calculus-from-practice-to-theory/) by Eugene Boman and Robert Rogers
+352. [Elementary Calculus: An Infinitesimal Approach](https://people.math.wisc.edu/~hkeisler/calc.html) by H. Jerome Keisler
+353. [Honors Calculus](https://academicweb.nd.edu/~andyp/teaching/2020FallMath10850/ClarkNotes.pdf) by Pete L. Clark
+354. [Integral Calculus: Mathematics 103](https://www.math.ucdavis.edu/~tjlewis/teaching/MAT17material/books/book_LEK/M103Fulltext.pdf) by Leah Edelstein-Keshet
+355. [Introduction to Analysis](https://www.math.ucdavis.edu/~hunter/intro_analysis_pdf/intro_analysis.html) by John K. Hunter
+356. [Introduction to Real Analysis](https://digitalcommons.trinity.edu/mono/7/) by William F. Trench
+357. [Lecture Notes in Calculus I](https://bpb-us-w2.wpmucdn.com/faculty.umaine.edu/dist/1/19/files/2022/08/calculus.pdf) by J. Streipel
+358. [Lecture Notes on Mathematical Analysis](https://www.math.nthu.edu.tw/~hyliao/AnalysisLectureNotes.pdf) by H.-Y. Liao
+359. [Mathematical Analysis, Volume I](http://www.trillia.com/dA/zakon-analysisI-us-one.pdf) by Elias Zakon
+360. [Methods of Real Analysis](https://openlibrary.org/books/OL5205094M/Methods_of_real_analysis) by Richard R. Goldberg (Open Library record)
+361. [Univariate Real Analysis](https://arxiv.org/pdf/2508.19405) by Martin Klazar
+362. [Complex Analysis](https://complexanalysis.org/howell-complex-analysis-web.pdf) by Russell W. Howell and John H. Mathews
+363. [Complex Variables](https://people.math.sc.edu/girardi/m7034/book/AshComplexVariablesWithHyperlinks.pdf) by Robert B. Ash and W. P. Novinger
+364. [A First Course in Complex Analysis](https://matthbeck.github.io/papers/complex.pdf) by Matthias Beck, Gerald Marchesi, Dennis Pixton, and Lucas Sabalka
+365. [Differential Equations I (lecture notes)](https://www.math.toronto.edu/selick/B44.pdf) by Paul Selick
+366. [Algebra, Topology, Differential Calculus, and Optimization Theory for Computer Science and Machine Learning](https://www.cis.upenn.edu/~jean/math-deep.pdf) by Jean Gallier and Jocelyn Quaintance
+367. [Contemporary Mathematics (OpenStax)](https://assets.openstax.org/oscms-prodcms/media/documents/contemporary-mathematics_-_WEB.pdf) by Donna Kirk et al.
+368. [Everything You Always Wanted to Know About Mathematics (But Didn't Even Know to Ask)](https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf) by Brendan W. Sullivan
+369. [Handbook of Mathematical Functions](https://personal.math.ubc.ca/~cbm/aands/abramowitz_and_stegun.pdf) by Milton Abramowitz and Irene A. Stegun
+370. [Introduction to University Mathematics](https://people.maths.ox.ac.uk/hewitt/publications/introduction.pdf) by Ian Hewitt
+371. [Klotz Online Math Notes](https://www.univmathnotes.com/) by R. G. Klotz
+372. [Maths 1 (lecture notes)](https://people.bath.ac.uk/ensdasr/ME10304.bho/maths1.pdf) by A. Rees
+373. [Pure Mathematics](https://archive.org/details/puremathematics0000pars) by S. L. Parsonson (Internet Archive library record)
+374. [Algorithms and Complexity](https://www.math.upenn.edu/~wilf/AlgComp.pdf) by Herbert S. Wilf
+375. [Applied Combinatorics](https://trotter.math.gatech.edu/book.pdf) by Mitchel T. Keller and William T. Trotter
+376. [Exploring Combinatorial Mathematics](https://openmathbooks.org/ecm/ecm.html) by Richard Grassl and Oscar Levin
+377. [Foundations of Applied Mathematics](https://foundations-of-applied-mathematics.github.io/) by Jeffrey Humpherys, Tyler J. Jarvis, et al.
+378. [Foundations of Computation](https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf) by Carol Critchlow and David Eck
+379. [Graph Theory (lecture notes)](https://roam.libraries.psu.edu/system/files/e-books/MATH485-Graph_Theory.pdf) by Christopher Griffin
+380. [Mathematical Methods for Computer Vision, Robotics, and Graphics (course notes)](https://graphics.stanford.edu/courses/cs205a-13-fall/assets/notes/cs205a_notes.pdf) by Justin Solomon
+381. [Scientific Computing](https://www.math.hkust.edu.hk/~machas/scientific-computing.pdf) by Jeffrey R. Chasnov
+382. [A Spiral Workbook for Discrete Mathematics](https://milneopentextbooks.org/a-spiral-workbook-for-discrete-mathematics/) by Harris Kwong
+383. [Start Doing Graph Theory](https://vertex.degree/pdf/book.pdf) by Mikhail Lavrov
 
 > **Our mathematics books at [russianmathbooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue) (commercial)**
 >
@@ -400,7 +534,10 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 > - **[Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
 > - **[Kiselev's Algebra, Part II](https://russianmathbooks.com/books/kiselev-algebra-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
 >
-> [More of our mathematics editions](#our-mathematics-editions-commercial).
+> - **[Kiselev's Planimetry](https://russianmathbooks.com/books/kiselev-planimetry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
+> - **[Kiselev's Calculus](https://russianmathbooks.com/books/kiselev-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)**.
+>
+> [More of our mathematics editions](#our-mathematics-editions-commercial) | [Find your level: free 5-minute quiz](https://russianmathbooks.com/start-here/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=placement_quiz#placement-quiz)
 
 ## Machine_learning
 1. [Machine Learning](https://www.cs.cmu.edu/~tom/files/MachineLearningTomMitchell.pdf) by Tom Mitchell, Carnegie Mellon.
@@ -413,6 +550,19 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 8. [Information Theory, Inference, and Learning Algorithms](https://www.inference.org.uk/itprnn/book.pdf) by David J. C. MacKay
 9. [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book.pdf) by Avrim Blum, John Hopcroft, and Ravindran Kannan
 10. [Learning Theory from First Principles](https://www.di.ens.fr/~fbach/ltfp_book.pdf) by Francis Bach
+11. [The Elements of Statistical Learning](https://hastie.su.domains/Papers/ESLII.pdf) by Trevor Hastie, Robert Tibshirani, and Jerome Friedman
+12. [CS229 Lecture Notes on Machine Learning](https://cs229.stanford.edu/main_notes.pdf) by Andrew Ng and Tengyu Ma
+13. [Mathematical Foundations of Deep Learning](https://arxiv.org/pdf/2603.18387) by X. Ye
+14. [Mathematical Theory of Deep Learning](https://arxiv.org/pdf/2407.18384) by Philipp Petersen and Jakob Zech
+15. [Mathematics of Neural Networks (lecture notes)](https://arxiv.org/abs/2403.04807) by Bart M. N. Smets
+16. [Patterns, Predictions, and Actions](https://mlstory.org/pdf/patterns.pdf) by Moritz Hardt and Benjamin Recht
+17. [Understanding Deep Learning](https://udlbook.github.io/udlbook/) by Simon J. D. Prince
+
+> **More on machine learning from Valery Manokhin (includes commercial books)**
+>
+> - **[valeriy.ai](https://valeriy.ai/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - books, essays and free guides on forecasting, conformal prediction and machine learning.
+> - **[conformalbenchmark.org](https://conformalbenchmark.org/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - open leaderboards comparing conformal prediction and probabilistic forecasting methods.
+> - **[conformalquant.com](https://conformalquant.com/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - conformal prediction and risk mathematics for finance, with guides and research notes.
 
 ## Physics
 1. [Problems in General Physics](https://archive.org/details/IrodovProblemsInGeneralPhysics) by Irodov
@@ -460,6 +610,15 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 40. [Key Problems of Physics and Astrophysics](https://archive.org/details/KeyProblemsOfPhysicsAndAstrophysics) by V. L. Ginzburg
 41. [A Physicist's ABC of Plasma Physics](https://archive.org/details/APhysicistsAbcOfPlasmaPhysics) by L. A. Artsimovich
 42. [Chaos: Classical and Quantum](https://chaosbook.org/) by Predrag Cvitanovic and collaborators
+43. [Classical Mechanics](https://www.physics.rutgers.edu/~shapiro/507/book.pdf) by Joel A. Shapiro
+44. [Introduction to Engineering Mathematics and Analysis](https://open.oregonstate.education/app/uploads/sites/246/2023/06/Introduction_to_Advanced_Engineering_Mathematics_and_AnalysisA.pdf) by Brian D. Wood
+45. [Lectures on Classical Dynamics](https://www.damtp.cam.ac.uk/user/tong/dynamics/clas.pdf) by David Tong
+46. [Mathematical Methods for Physics](https://web.archive.org/web/20160807113844id_/http://www.theory.physics.manchester.ac.uk/~godfrey/lecture/PHYS30672/Notes.pdf) by Niels Walet (Web Archive copy)
+47. [Mathematics for Physics](https://people.physics.illinois.edu/stone/bookmaster.pdf) by Michael Stone and Paul Goldbart
+
+> **Mathematics for physicists: our editions (commercial)**
+>
+> [Piskunov's Calculus, Volume I](https://russianmathbooks.com/books/piskunov-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Volume II](https://russianmathbooks.com/books/piskunov-calculus-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Smirnov's Course of Higher Mathematics, Volume I](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Volume II](https://russianmathbooks.com/books/smirnov-higher-mathematics-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
 
 ## Probability
 1. [Probability : a survey of the mathematical theory](https://archive.org/details/probabilitysurve0000lamp_d6r3) by John Lamperti 🔥🔥🔥🔥🔥
@@ -481,6 +640,13 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 17. [Markov Chains and Mixing Times](https://pages.uoregon.edu/dlevin/MARKOV/markovmixing.pdf) by David A. Levin and Yuval Peres, with Elizabeth L. Wilmer
 18. [An Introduction to Measure Theory](https://terrytao.files.wordpress.com/2012/12/gsm-126-tao5-measure-book.pdf) by Terence Tao
 19. [Applied Stochastic Processes in science and engineering](https://www.math.uwaterloo.ca/~mscott/Little_Notes.pdf) by Matt Scott
+20. [High-Dimensional Probability](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf) by Roman Vershynin
+21. [Introduction to Probability](http://probabilitybook.net/) by Joseph K. Blitzstein and Jessica Hwang
+22. [Probability, Statistics and Linear Algebra (course notes)](https://people.math.harvard.edu/~knill/teaching/math19b_2011/handouts/chapters1-19.pdf) by Clifford H. Taubes
+23. [OpenIntro Statistics](https://leanpub.com/os) by David Diez, Mine Cetinkaya-Rundel, and Christopher Barr (pay what you want, including free)
+24. [Probability and Statistics: The Science of Uncertainty](https://utstat.utoronto.ca/mikevans/jeffrosenthal/book.pdf) by Michael J. Evans and Jeffrey S. Rosenthal
+25. [Probability for Computer Scientists](https://chrispiech.github.io/probabilityForComputerScientists/en/ProbabilityForComputerScientists.pdf) by Chris Piech
+26. [Probability on Trees and Networks](https://rdlyons.pages.iu.edu/prbtree/book_online.pdf) by Russell Lyons and Yuval Peres
 
 ## Econometrics
 1. [Basic Econometrics](http://www2.econ.univpm.it/servizi/hpp/lucchetti/didattica/basic.pdf) by Riccardo (Jack) Lucchetti (2024)
@@ -493,6 +659,17 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 3. [Lecture Notes on Optimization](https://people.eecs.berkeley.edu/~varaiya/papers_ps.dir/NOO.pdf)
 4. [An introduction to optimization on smooth manifolds](https://www.nicolasboumal.net/book/IntroOptimManifolds_Boumal_2023.pdf) by Nicolas Boumal
 5. [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf) by Stephen Boyd and Lieven Vandenberghe
+6. [Branch-and-Price](https://link.springer.com/content/pdf/10.1007/978-3-031-96917-1.pdf) by Jacques Desrosiers, Marco Lübbecke, Guy Desaulniers, and Jean Bertrand Gauthier (open access)
+7. [Convex Optimization: Algorithms and Complexity](http://sbubeck.com/Bubeck15.pdf) by Sébastien Bubeck
+8. [Convex Optimization: EE227BT Lecture Notes](https://people.eecs.berkeley.edu/~elghaoui/Teaching/EE227BT/LectureNotes_EE227BT.pdf) by Laurent El Ghaoui
+9. [A First Course in Optimization](https://faculty.uml.edu/cbyrne/optfirst0.pdf) by Charles L. Byrne
+10. [Introduction to Online Convex Optimization](https://arxiv.org/pdf/1909.05207) by Elad Hazan
+11. [Introduction to Optimization (lecture notes)](https://scoop.iwr.uni-heidelberg.de/teaching/2022ws/short-course-optimization/introduction-to-optimization-lecture-notes-20230329.pdf) by Roland Herzog
+12. [An Introduction to Optimization Algorithms](https://thomasweise.github.io/aitoa/aitoa.pdf) by Thomas Weise
+13. [Introduction to Stochastic Gradient Methods](https://arxiv.org/pdf/2606.03953) by Simon Weissmann
+14. [Lecture Notes on Numerical Optimization](https://faculty.ucmerced.edu/mcarreira-perpinan/teaching/EECS260/lecture-notes.pdf) by Miguel Á. Carreira-Perpiñán
+15. [A Modern Introduction to Online Learning](https://arxiv.org/pdf/1912.13213) by Francesco Orabona
+16. [Optimization: Principles and Algorithms](https://transp-or.epfl.ch/books/optimization/html/OptimizationPrinciplesAlgorithms2018.pdf) by Michel Bierlaire
 
 ## Information_theory
 1. [A first course in information theory](https://iest2.ie.cuhk.edu.hk/~whyeung/tempo/main.pdf) by Raymond Yeung, Chinese University of Hong Kong
@@ -509,7 +686,7 @@ English editions published by Northern Star Academic Press at **[russianmathbook
 1. [Sonia Kovalevsky : biography and autobiography](https://archive.org/details/soniakovalevskyb00kova/page/n9/mode/2up)
 2. [Sonya Kovalevsky - her recollections of childhood](https://ia800206.us.archive.org/33/items/sonyakovalevsky00kovaiala/sonyakovalevsky00kovaiala.pdf)
 3. [games, gods and gambling](https://archive.org/details/gamesgodsgamblin0000fnda)
-4. [History of Mathematics](https://archive.org/details/a-history-of-mathematics-3rd-edition/)
+4. [History of Mathematics](https://archive.org/details/a-history-of-mathematics-3rd-edition/) → Our edition on this topic: [Yushkevich: History of Mathematics in Russia](https://russianmathbooks.com/books/yushkevich-history-mathematics-russia/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=free_match) (commercial).
 5. [The Collected Mathematical Papers of James Joseph Sylvester: Volume IV](https://archive.org/details/SylvesterCollected4) by James Joseph Sylvester
 6. [The Collected Mathematical Papers of James Joseph Sylvester: Volume 2](https://archive.org/details/SylvesterCollected2) by James Joseph Sylvester
 7. [Euclid's Elements](https://mathcs.clarku.edu/~djoyce/elements/elements.html) by Euclid; web edition by David E. Joyce
@@ -525,7 +702,9 @@ Many of them were trained using textbooks designed with a radically different ph
 - emphasis on **logical reasoning**
 - strong problem-solving culture
 
-Books like **Kiselev's Arithmetic** played a central role in this tradition.
+Books like **[Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=soviet_education)** played a central role in this tradition.
+
+You can now read them in English: [see where to start](#where-to-start-arithmetic-to-analysis) or [browse all our editions](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=soviet_education).
 
 ---
 
@@ -538,3 +717,6 @@ You can support this free collection by buying our English editions of classical
 More about my work:
 
 [valeriy.ai](https://valeriy.ai)
+
+- **[conformalbenchmark.org](https://conformalbenchmark.org/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - open leaderboards comparing conformal prediction and probabilistic forecasting methods.
+- **[conformalquant.com](https://conformalquant.com/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=author_sites)** - conformal prediction and risk mathematics for finance, with guides and research notes.
