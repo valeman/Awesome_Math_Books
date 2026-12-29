@@ -526,6 +526,7 @@ Each set costs less than buying its books separately.
 381. [Scientific Computing](https://www.math.hkust.edu.hk/~machas/scientific-computing.pdf) by Jeffrey R. Chasnov
 382. [A Spiral Workbook for Discrete Mathematics](https://milneopentextbooks.org/a-spiral-workbook-for-discrete-mathematics/) by Harris Kwong
 383. [Start Doing Graph Theory](https://vertex.degree/pdf/book.pdf) by Mikhail Lavrov
+384. [Street-Fighting Mathematics: The Art of Educated Guessing and Opportunistic Problem Solving](https://ocw.mit.edu/courses/18-098-street-fighting-mathematics-january-iap-2008/d937ad2ca4b7839a5b3bd92e30ee483e_MIT18_098IAP08_draft_text.pdf) by Sanjoy Mahajan (MIT OpenCourseWare)
 
 > **Our mathematics books at [russianmathbooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue) (commercial)**
 >
