@@ -94,6 +94,7 @@ Each set costs less than buying its books separately.
 
 - **Arithmetic:** [Kiselev's Arithmetic](https://russianmathbooks.com/books/kiselev-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Berezanskaya: Arithmetic - Problems and Exercises](https://russianmathbooks.com/books/berezanskaya-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Systematic Course of Arithmetic](https://russianmathbooks.com/books/kiselev-systematic-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Malinin and Burenin's Arithmetic](https://russianmathbooks.com/books/malinin-burenin-arithmetic/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Vereshchagin's Arithmetic Problems](https://russianmathbooks.com/books/vereshchagin-arithmetic-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Malinin's Problems for Mental Calculation](https://russianmathbooks.com/books/malinin-mental-calculation/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Rachinsky: 1001 Problems in Mental Arithmetic](https://russianmathbooks.com/books/rachinsky-1001-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Solutions to Rachinsky's 1001 Problems](https://russianmathbooks.com/books/rachinsky-1001-solutions/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
 - **Algebra:** [Kiselev's Algebra, Part I](https://russianmathbooks.com/books/kiselev-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Algebra, Part II](https://russianmathbooks.com/books/kiselev-algebra-part-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Elementary Algebra](https://russianmathbooks.com/books/kiselev-elementary-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Elements of Algebra and Analysis, Part One](https://russianmathbooks.com/books/kiselev-elements-algebra-analysis-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Problems and Exercises in Elementary Algebra](https://russianmathbooks.com/books/kiselev-problems-elementary-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Shaposhnikov and Valtsov's Algebra Problems, Part I](https://russianmathbooks.com/books/shaposhnikov-valtsov-algebra-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Barsukov's Algebra](https://russianmathbooks.com/books/barsukov-algebra/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
+- **Linear algebra:** **[Linear Algebra Done Properly: Matrix Theory, Constructive Proofs, Dynamical Systems & Machine Learning](https://linearalgebradoneproperly.com/)** by Valery Manokhin, PhD (Northern Star Academic Press, 2026, 320 pp, ISBN 978-1-80910-400-7 / 978-1-80910-401-4) · [60 MIT Python labs](https://github.com/valeman/linear-algebra-done-properly-code) (18 live stability benchmarks, 4 interactive visual labs, 100-topic Primer)
 - **Geometry:** [Kiselev's Planimetry](https://russianmathbooks.com/books/kiselev-planimetry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Elementary Geometry](https://russianmathbooks.com/books/kiselev-elementary-geometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Kiselev's Stereometry](https://russianmathbooks.com/books/kiselev-stereometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Rybkin's Planimetry Problems](https://russianmathbooks.com/books/rybkin-planimetry-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
 - **Trigonometry:** [Rashevsky's Trigonometry](https://russianmathbooks.com/books/rashevsky-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Rybkin's Plane Trigonometry](https://russianmathbooks.com/books/rybkin-plane-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Davidov's Beginnings of Trigonometry](https://russianmathbooks.com/books/davidov-trigonometry/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
 - **Calculus and analysis:** [Kiselev's Calculus](https://russianmathbooks.com/books/kiselev-calculus/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Fikhtengol'ts' Foundations of Mathematical Analysis, Volume I](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Fikhtengol'ts' Foundations of Mathematical Analysis, Volume II](https://russianmathbooks.com/books/fikhtengolts-analysis-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Fikhtengol'ts' Course of Differential and Integral Calculus, Volume I](https://russianmathbooks.com/books/fikhtengolts-course-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Piskunov's Calculus, Volume I](https://russianmathbooks.com/books/piskunov-calculus-volume-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Volume II](https://russianmathbooks.com/books/piskunov-calculus-volume-ii/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Granville and Luzin's Calculus, Part I](https://russianmathbooks.com/books/granville-luzin-calculus-part-i/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Demidovich's Analysis Problems](https://russianmathbooks.com/books/demidovich-analysis-problems/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Demidovich's Analysis Problems for Engineers](https://russianmathbooks.com/books/demidovich-analysis-problems-engineering/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions) · [Luzin's Theory of Functions of a Real Variable](https://russianmathbooks.com/books/luzin-theory-of-functions-real-variable/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_editions)
@@ -469,64 +470,65 @@ Each set costs less than buying its books separately.
 324. [Linear Algebra (course notes)](https://www.math.ucdavis.edu/~anne/linear_algebra/mat67_course_notes.pdf) by Isaiah Lankham, Bruno Nachtergaele, and Anne Schilling
 325. [Linear Algebra for Computer Science (free edition)](https://la4cs.com/files/LA4CS-Free.pdf) by Manoj Thulasidas
 326. [Matrix Calculus for Machine Learning and Beyond (MIT 18.S096 notes)](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/mit18_s096iap23_lec_full.pdf) by Paige Bright, Alan Edelman, and Steven G. Johnson
-327. [Analytic Geometry](https://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf) by L. P. Siceloff, G. Wentworth, and D. E. Smith
-328. [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader and Dustin Ross (open access)
-329. [College Trigonometry](https://www.stitz-zeager.com/szct07042013.pdf) by Carl Stitz and Jeff Zeager
-330. [Differential Geometry: A First Course in Curves and Surfaces](https://www.math.uga.edu/sites/default/files/inline-files/ShifrinDiffGeo.pdf) by Theodore Shifrin
-331. [Differential Geometry: From Elastic Curves to Willmore Surfaces](https://link.springer.com/content/pdf/10.1007/978-3-031-39838-4.pdf) by Ulrich Pinkall and Oliver Gross (open access)
-332. [Elementary College Geometry](https://open.umn.edu/opentextbooks/textbooks/elementary-college-geometry) by Henry Africk
-333. [Plane Geometry](https://djm.cc/library/Plane_Geometry_Wentworth_Smith_edited.pdf) by G. Wentworth and D. E. Smith
-334. [The Rising Sea: Foundations of Algebraic Geometry](https://math.stanford.edu/~vakil/216blog/FOAGnov1817public.pdf) by Ravi Vakil
-335. [Trigonometry](https://www.mecmath.net/trig/Trigonometry.pdf) by Michael Corral
-336. [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf) by Allen Hatcher
-337. [A Concise Course in Algebraic Topology](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf) by J. P. May
-338. [Topology Without Tears](https://www.topologywithouttears.net/topbook.pdf) by Sidney A. Morris
-339. [Active Calculus: Single Variable](https://activecalculus.org/single2e/frontmatter.html) by Matthew Boelkins, David Austin, and Steven Schlicker
-340. [Advanced Calculus](https://people.math.harvard.edu/~shlomo/docs/Advanced_Calculus.pdf) by Lynn H. Loomis and Shlomo Sternberg
-341. [Advanced Calculus](https://sites.math.washington.edu/~folland/AdvCalc24.pdf) by Gerald B. Folland
-342. [Analysis of Functions of a Single Variable](https://spot.colorado.edu/~baggett/book.pdf) by Lawrence W. Baggett
-343. [The AP Calculus Problem Book](https://www.foresthillshs.org/ourpages/auto/2011/9/17/35386410/APCalcProbBook.pdf) by Chuck Garner
-344. [APEX Calculus](https://www.apexcalculus.com/downloads) by Gregory Hartman et al.
-345. [Basic Real Analysis](https://www.math.stonybrook.edu/~aknapp/download/b2-realanal-inside.pdf) by Anthony W. Knapp
-346. [Calculus](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf) by Gilbert Strang (MIT OpenCourseWare)
-347. [Calculus in Context](https://www.science.smith.edu/~callahan/cic/book.pdf) by James Callahan, David Cox, Kenneth Hoffman, et al.
-348. [Calculus: Early Transcendentals](https://open.umn.edu/opentextbooks/textbooks/415) by David Guichard
-349. [CLP-2 Integral Calculus: Problem Book](https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_problems.pdf) by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager
-350. [CLP-4 Vector Calculus](https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc_text.pdf) by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager
-351. [Differential Calculus: From Practice to Theory](https://milneopentextbooks.org/differential-calculus-from-practice-to-theory/) by Eugene Boman and Robert Rogers
-352. [Elementary Calculus: An Infinitesimal Approach](https://people.math.wisc.edu/~hkeisler/calc.html) by H. Jerome Keisler
-353. [Honors Calculus](https://academicweb.nd.edu/~andyp/teaching/2020FallMath10850/ClarkNotes.pdf) by Pete L. Clark
-354. [Integral Calculus: Mathematics 103](https://www.math.ucdavis.edu/~tjlewis/teaching/MAT17material/books/book_LEK/M103Fulltext.pdf) by Leah Edelstein-Keshet
-355. [Introduction to Analysis](https://www.math.ucdavis.edu/~hunter/intro_analysis_pdf/intro_analysis.html) by John K. Hunter
-356. [Introduction to Real Analysis](https://digitalcommons.trinity.edu/mono/7/) by William F. Trench
-357. [Lecture Notes in Calculus I](https://bpb-us-w2.wpmucdn.com/faculty.umaine.edu/dist/1/19/files/2022/08/calculus.pdf) by J. Streipel
-358. [Lecture Notes on Mathematical Analysis](https://www.math.nthu.edu.tw/~hyliao/AnalysisLectureNotes.pdf) by H.-Y. Liao
-359. [Mathematical Analysis, Volume I](http://www.trillia.com/dA/zakon-analysisI-us-one.pdf) by Elias Zakon
-360. [Methods of Real Analysis](https://openlibrary.org/books/OL5205094M/Methods_of_real_analysis) by Richard R. Goldberg (Open Library record)
-361. [Univariate Real Analysis](https://arxiv.org/pdf/2508.19405) by Martin Klazar
-362. [Complex Analysis](https://complexanalysis.org/howell-complex-analysis-web.pdf) by Russell W. Howell and John H. Mathews
-363. [Complex Variables](https://people.math.sc.edu/girardi/m7034/book/AshComplexVariablesWithHyperlinks.pdf) by Robert B. Ash and W. P. Novinger
-364. [A First Course in Complex Analysis](https://matthbeck.github.io/papers/complex.pdf) by Matthias Beck, Gerald Marchesi, Dennis Pixton, and Lucas Sabalka
-365. [Differential Equations I (lecture notes)](https://www.math.toronto.edu/selick/B44.pdf) by Paul Selick
-366. [Algebra, Topology, Differential Calculus, and Optimization Theory for Computer Science and Machine Learning](https://www.cis.upenn.edu/~jean/math-deep.pdf) by Jean Gallier and Jocelyn Quaintance
-367. [Contemporary Mathematics (OpenStax)](https://assets.openstax.org/oscms-prodcms/media/documents/contemporary-mathematics_-_WEB.pdf) by Donna Kirk et al.
-368. [Everything You Always Wanted to Know About Mathematics (But Didn't Even Know to Ask)](https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf) by Brendan W. Sullivan
-369. [Handbook of Mathematical Functions](https://personal.math.ubc.ca/~cbm/aands/abramowitz_and_stegun.pdf) by Milton Abramowitz and Irene A. Stegun
-370. [Introduction to University Mathematics](https://people.maths.ox.ac.uk/hewitt/publications/introduction.pdf) by Ian Hewitt
-371. [Klotz Online Math Notes](https://www.univmathnotes.com/) by R. G. Klotz
-372. [Maths 1 (lecture notes)](https://people.bath.ac.uk/ensdasr/ME10304.bho/maths1.pdf) by A. Rees
-373. [Pure Mathematics](https://archive.org/details/puremathematics0000pars) by S. L. Parsonson (Internet Archive library record)
-374. [Algorithms and Complexity](https://www.math.upenn.edu/~wilf/AlgComp.pdf) by Herbert S. Wilf
-375. [Applied Combinatorics](https://trotter.math.gatech.edu/book.pdf) by Mitchel T. Keller and William T. Trotter
-376. [Exploring Combinatorial Mathematics](https://openmathbooks.org/ecm/ecm.html) by Richard Grassl and Oscar Levin
-377. [Foundations of Applied Mathematics](https://foundations-of-applied-mathematics.github.io/) by Jeffrey Humpherys, Tyler J. Jarvis, et al.
-378. [Foundations of Computation](https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf) by Carol Critchlow and David Eck
-379. [Graph Theory (lecture notes)](https://roam.libraries.psu.edu/system/files/e-books/MATH485-Graph_Theory.pdf) by Christopher Griffin
-380. [Mathematical Methods for Computer Vision, Robotics, and Graphics (course notes)](https://graphics.stanford.edu/courses/cs205a-13-fall/assets/notes/cs205a_notes.pdf) by Justin Solomon
-381. [Scientific Computing](https://www.math.hkust.edu.hk/~machas/scientific-computing.pdf) by Jeffrey R. Chasnov
-382. [A Spiral Workbook for Discrete Mathematics](https://milneopentextbooks.org/a-spiral-workbook-for-discrete-mathematics/) by Harris Kwong
-383. [Start Doing Graph Theory](https://vertex.degree/pdf/book.pdf) by Mikhail Lavrov
-384. [Street-Fighting Mathematics: The Art of Educated Guessing and Opportunistic Problem Solving](https://ocw.mit.edu/courses/18-098-street-fighting-mathematics-january-iap-2008/d937ad2ca4b7839a5b3bd92e30ee483e_MIT18_098IAP08_draft_text.pdf) by Sanjoy Mahajan (MIT OpenCourseWare)
+327. [Linear Algebra Done Properly: Matrix Theory, Constructive Proofs, Dynamical Systems & Machine Learning](https://linearalgebradoneproperly.com/) by Valery Manokhin, PhD (Northern Star Academic Press, 2026, 320 pp, ISBN 978-1-80910-400-7 / 978-1-80910-401-4). **Commercial.** Open-source companion: [linear-algebra-done-properly-code](https://github.com/valeman/linear-algebra-done-properly-code) (60 MIT Python labs), plus 18 live stability benchmarks, 4 interactive visual labs, and a 100-topic Primer.
+328. [Analytic Geometry](https://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf) by L. P. Siceloff, G. Wentworth, and D. E. Smith
+329. [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader and Dustin Ross (open access)
+330. [College Trigonometry](https://www.stitz-zeager.com/szct07042013.pdf) by Carl Stitz and Jeff Zeager
+331. [Differential Geometry: A First Course in Curves and Surfaces](https://www.math.uga.edu/sites/default/files/inline-files/ShifrinDiffGeo.pdf) by Theodore Shifrin
+332. [Differential Geometry: From Elastic Curves to Willmore Surfaces](https://link.springer.com/content/pdf/10.1007/978-3-031-39838-4.pdf) by Ulrich Pinkall and Oliver Gross (open access)
+333. [Elementary College Geometry](https://open.umn.edu/opentextbooks/textbooks/elementary-college-geometry) by Henry Africk
+334. [Plane Geometry](https://djm.cc/library/Plane_Geometry_Wentworth_Smith_edited.pdf) by G. Wentworth and D. E. Smith
+335. [The Rising Sea: Foundations of Algebraic Geometry](https://math.stanford.edu/~vakil/216blog/FOAGnov1817public.pdf) by Ravi Vakil
+336. [Trigonometry](https://www.mecmath.net/trig/Trigonometry.pdf) by Michael Corral
+337. [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf) by Allen Hatcher
+338. [A Concise Course in Algebraic Topology](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf) by J. P. May
+339. [Topology Without Tears](https://www.topologywithouttears.net/topbook.pdf) by Sidney A. Morris
+340. [Active Calculus: Single Variable](https://activecalculus.org/single2e/frontmatter.html) by Matthew Boelkins, David Austin, and Steven Schlicker
+341. [Advanced Calculus](https://people.math.harvard.edu/~shlomo/docs/Advanced_Calculus.pdf) by Lynn H. Loomis and Shlomo Sternberg
+342. [Advanced Calculus](https://sites.math.washington.edu/~folland/AdvCalc24.pdf) by Gerald B. Folland
+343. [Analysis of Functions of a Single Variable](https://spot.colorado.edu/~baggett/book.pdf) by Lawrence W. Baggett
+344. [The AP Calculus Problem Book](https://www.foresthillshs.org/ourpages/auto/2011/9/17/35386410/APCalcProbBook.pdf) by Chuck Garner
+345. [APEX Calculus](https://www.apexcalculus.com/downloads) by Gregory Hartman et al.
+346. [Basic Real Analysis](https://www.math.stonybrook.edu/~aknapp/download/b2-realanal-inside.pdf) by Anthony W. Knapp
+347. [Calculus](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf) by Gilbert Strang (MIT OpenCourseWare)
+348. [Calculus in Context](https://www.science.smith.edu/~callahan/cic/book.pdf) by James Callahan, David Cox, Kenneth Hoffman, et al.
+349. [Calculus: Early Transcendentals](https://open.umn.edu/opentextbooks/textbooks/415) by David Guichard
+350. [CLP-2 Integral Calculus: Problem Book](https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_problems.pdf) by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager
+351. [CLP-4 Vector Calculus](https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc_text.pdf) by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager
+352. [Differential Calculus: From Practice to Theory](https://milneopentextbooks.org/differential-calculus-from-practice-to-theory/) by Eugene Boman and Robert Rogers
+353. [Elementary Calculus: An Infinitesimal Approach](https://people.math.wisc.edu/~hkeisler/calc.html) by H. Jerome Keisler
+354. [Honors Calculus](https://academicweb.nd.edu/~andyp/teaching/2020FallMath10850/ClarkNotes.pdf) by Pete L. Clark
+355. [Integral Calculus: Mathematics 103](https://www.math.ucdavis.edu/~tjlewis/teaching/MAT17material/books/book_LEK/M103Fulltext.pdf) by Leah Edelstein-Keshet
+356. [Introduction to Analysis](https://www.math.ucdavis.edu/~hunter/intro_analysis_pdf/intro_analysis.html) by John K. Hunter
+357. [Introduction to Real Analysis](https://digitalcommons.trinity.edu/mono/7/) by William F. Trench
+358. [Lecture Notes in Calculus I](https://bpb-us-w2.wpmucdn.com/faculty.umaine.edu/dist/1/19/files/2022/08/calculus.pdf) by J. Streipel
+359. [Lecture Notes on Mathematical Analysis](https://www.math.nthu.edu.tw/~hyliao/AnalysisLectureNotes.pdf) by H.-Y. Liao
+360. [Mathematical Analysis, Volume I](http://www.trillia.com/dA/zakon-analysisI-us-one.pdf) by Elias Zakon
+361. [Methods of Real Analysis](https://openlibrary.org/books/OL5205094M/Methods_of_real_analysis) by Richard R. Goldberg (Open Library record)
+362. [Univariate Real Analysis](https://arxiv.org/pdf/2508.19405) by Martin Klazar
+363. [Complex Analysis](https://complexanalysis.org/howell-complex-analysis-web.pdf) by Russell W. Howell and John H. Mathews
+364. [Complex Variables](https://people.math.sc.edu/girardi/m7034/book/AshComplexVariablesWithHyperlinks.pdf) by Robert B. Ash and W. P. Novinger
+365. [A First Course in Complex Analysis](https://matthbeck.github.io/papers/complex.pdf) by Matthias Beck, Gerald Marchesi, Dennis Pixton, and Lucas Sabalka
+366. [Differential Equations I (lecture notes)](https://www.math.toronto.edu/selick/B44.pdf) by Paul Selick
+367. [Algebra, Topology, Differential Calculus, and Optimization Theory for Computer Science and Machine Learning](https://www.cis.upenn.edu/~jean/math-deep.pdf) by Jean Gallier and Jocelyn Quaintance
+368. [Contemporary Mathematics (OpenStax)](https://assets.openstax.org/oscms-prodcms/media/documents/contemporary-mathematics_-_WEB.pdf) by Donna Kirk et al.
+369. [Everything You Always Wanted to Know About Mathematics (But Didn't Even Know to Ask)](https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf) by Brendan W. Sullivan
+370. [Handbook of Mathematical Functions](https://personal.math.ubc.ca/~cbm/aands/abramowitz_and_stegun.pdf) by Milton Abramowitz and Irene A. Stegun
+371. [Introduction to University Mathematics](https://people.maths.ox.ac.uk/hewitt/publications/introduction.pdf) by Ian Hewitt
+372. [Klotz Online Math Notes](https://www.univmathnotes.com/) by R. G. Klotz
+373. [Maths 1 (lecture notes)](https://people.bath.ac.uk/ensdasr/ME10304.bho/maths1.pdf) by A. Rees
+374. [Pure Mathematics](https://archive.org/details/puremathematics0000pars) by S. L. Parsonson (Internet Archive library record)
+375. [Algorithms and Complexity](https://www.math.upenn.edu/~wilf/AlgComp.pdf) by Herbert S. Wilf
+376. [Applied Combinatorics](https://trotter.math.gatech.edu/book.pdf) by Mitchel T. Keller and William T. Trotter
+377. [Exploring Combinatorial Mathematics](https://openmathbooks.org/ecm/ecm.html) by Richard Grassl and Oscar Levin
+378. [Foundations of Applied Mathematics](https://foundations-of-applied-mathematics.github.io/) by Jeffrey Humpherys, Tyler J. Jarvis, et al.
+379. [Foundations of Computation](https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf) by Carol Critchlow and David Eck
+380. [Graph Theory (lecture notes)](https://roam.libraries.psu.edu/system/files/e-books/MATH485-Graph_Theory.pdf) by Christopher Griffin
+381. [Mathematical Methods for Computer Vision, Robotics, and Graphics (course notes)](https://graphics.stanford.edu/courses/cs205a-13-fall/assets/notes/cs205a_notes.pdf) by Justin Solomon
+382. [Scientific Computing](https://www.math.hkust.edu.hk/~machas/scientific-computing.pdf) by Jeffrey R. Chasnov
+383. [A Spiral Workbook for Discrete Mathematics](https://milneopentextbooks.org/a-spiral-workbook-for-discrete-mathematics/) by Harris Kwong
+384. [Start Doing Graph Theory](https://vertex.degree/pdf/book.pdf) by Mikhail Lavrov
+385. [Street-Fighting Mathematics: The Art of Educated Guessing and Opportunistic Problem Solving](https://ocw.mit.edu/courses/18-098-street-fighting-mathematics-january-iap-2008/d937ad2ca4b7839a5b3bd92e30ee483e_MIT18_098IAP08_draft_text.pdf) by Sanjoy Mahajan (MIT OpenCourseWare)
 
 > **Our mathematics books at [russianmathbooks.com](https://russianmathbooks.com/books/?utm_source=awesome_math_books&utm_medium=github&utm_campaign=publisher_catalogue) (commercial)**
 >
